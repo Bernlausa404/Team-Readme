@@ -1,10 +1,7 @@
 # Administration
 
 ## About
-yoehms-patch-2
-Comsci, 9-Cesium, Sir Kyle
-=======
-I am Batch 2030, Grade 9, representing the sins of Greed and Pride.
+yoehms-patch-2 Comsci, 9-Cesium, Sir Kyle. I am Batch 2030, Grade 9, representing the sins of Greed and Pride.
  main
 
 ## Members
