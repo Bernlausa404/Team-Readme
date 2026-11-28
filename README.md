@@ -10,6 +10,11 @@ yoehms-patch-2 Comsci, 9-Cesium, Sir Kyle. I am Batch 2030, Grade 9, representin
 | Bern Ernest L. Lausa | Student A | [Bernlausa404](https://github.com/Bernlausa404) |
 | Yoram Wainscott R. Castro | Student B | [yoehms](https://github.com/yoehms) |
 
+## Tools
+- Notepad
+- VSCode
+- GitHub
+  
 ## Meeting Schedule
 | Days | TImes|
 | :--- | :--- |
