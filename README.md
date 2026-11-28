@@ -13,6 +13,13 @@ I am Batch 2030, Grade 9, representing the sins of Greed and Pride.
 | Bern Ernest L. Lausa | Student A | [Bernlausa404](https://github.com/Bernlausa404) |
 | Yoram Wainscott R. Castro | Student B | [yoehms](https://github.com/yoehms) |
 
+## Meeting Schedule
+| Days | TImes|
+| :--- | :--- |
+| Wednesday | Last Period |
+| Thursday | Last Period |
+
+
 ## Contact
 Ask us questions through the Issues tab.
 
