@@ -1,11 +1,11 @@
 # Administration
 ## Table of Contents
-[About](#About)
-[Members](#Members)
-[Tools](#Tools)
-[Meeting Schedule](#MeetingSchedule)
-[Contact](#Contact)
-[Learning Goals](#LearningGoals)
+[About](##About)
+[Members](##Members)
+[Tools](##Tools)
+[Meeting Schedule](##MeetingSchedule)
+[Contact](##Contact)
+[Learning Goals](##LearningGoals)
 
 ## About
 yoehms-patch-2 Comsci, 9-Cesium, Sir Kyle. I am Batch 2030, Grade 9, representing the sins of Greed and Pride.
@@ -22,7 +22,7 @@ yoehms-patch-2 Comsci, 9-Cesium, Sir Kyle. I am Batch 2030, Grade 9, representin
 - VSCode
 - GitHub
   
-## Meeting Schedule
+## MeetingSchedule
 | Days | TImes|
 | :--- | :--- |
 | Wednesday | Last Period |
@@ -32,7 +32,7 @@ yoehms-patch-2 Comsci, 9-Cesium, Sir Kyle. I am Batch 2030, Grade 9, representin
 ## Contact
 Ask us questions through the Issues tab.
 
-## Learning Goals
+## LearningGoals
 - **Coding**
 - Problem Solving
 - Teamwork
