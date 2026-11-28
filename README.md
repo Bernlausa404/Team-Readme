@@ -1,7 +1,7 @@
 # Administration
 
 ## About
-This repository is for our branching and merge conflict activity.
+Comsci, 9-Cesium, Sir Kyle
 
 ## Members
 | Name | Role | GitHub Profile |
