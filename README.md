@@ -18,6 +18,13 @@ I am Batch 2030, Grade 9, representing the sins of Greed and Pride.
 - VSCode
 - GitHub
   
+## Meeting Schedule
+| Days | TImes|
+| :--- | :--- |
+| Wednesday | Last Period |
+| Thursday | Last Period |
+
+
 ## Contact
 Ask us questions through the Issues tab.
 
