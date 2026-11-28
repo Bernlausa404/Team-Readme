@@ -1,7 +1,7 @@
 # Administration
 
 ## About
-This repository is for our branching and merge conflict activity.
+I am Batch 2030, Grade 9, representing the sins of Greed and Pride.
 
 ## Members
 | Name | Role | GitHub Profile |
